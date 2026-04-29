@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hola, soy Carlos Aburto | Product Owner & Data Strategist 👋
+💬 Especialista en transformar grandes volúmenes de datos en decisiones estratégicas de producto. Implemento flujos de trabajo con GenAI para optimizar la planificación y ejecución técnica.
+
+## Tech Stacks
 
 <!--
 **Carlos-Aburto-Herrera/Carlos-Aburto-Herrera** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
